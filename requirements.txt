@@ -1,0 +1,6 @@
+# House Price Predictor - Requirements
+# Module 2: Curve Fitting, Correlation & Regression
+
+numpy>=1.24.0
+matplotlib>=3.7.0
+pandas>=2.0.0

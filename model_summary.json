@@ -1,0 +1,14 @@
+{
+  "model_type": "Linear Regression (Least Squares)",
+  "equation": "Price = 51049.89 + 144.2607 * Area",
+  "statistics": {
+    "intercept (a)": 51049.89,
+    "slope (b)": 144.2607,
+    "correlation_coefficient (r)": 0.9754,
+    "r_squared (R^2)": 0.9513,
+    "mean_area": 2559.66,
+    "mean_price": 420308.34,
+    "equation": "Price = 51049.89 + 144.2607 * Area"
+  },
+  "interpretation": "Positive Very Strong correlation (r = 0.9754)"
+}
